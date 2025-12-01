@@ -1,0 +1,16 @@
+{
+  "compatibility_date": "2025-10-08",
+  "main": "src/index.ts",
+  "name": "retell-mock",
+  "upload_source_maps": true,
+  "observability": {
+    "enabled": true
+  },
+  "d1_databases": [
+    {
+      "binding": "DB",
+      "database_name": "retell-mock-db",
+      "database_id": "532d9861-cb13-41ba-afd3-2db284682fef"
+    }
+  ]
+}
